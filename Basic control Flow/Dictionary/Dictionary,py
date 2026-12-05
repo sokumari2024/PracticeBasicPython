@@ -1,0 +1,7 @@
+s="Hello Hi Hell Haye"
+word=s.split()
+print(word)
+for i in word:
+    if len(set(i))==len(i) and len(i)>3:
+        print(i)
+  

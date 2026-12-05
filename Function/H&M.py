@@ -8,5 +8,6 @@ def height_category(height):
     elif 180 <= height :
         return "L"
 
-categories = list(map(height_category, height))
+#categories = list(map(height_category, height))
+categories = list(map(lambda h: height_category(h), height))
 print(categories)
